@@ -113,6 +113,9 @@
         <source src="static/videos/formationMotion.mp4"
         type="video/mp4">
       </video>
+      <h2 class="subtitle has-text-centered">
+       Seven scaled physical vehicles stably maintain the desired interlaced formation, demonstrating the practical applicability of TOGIA.
+      </h2>
     </div>
   </div>
 </section>
@@ -126,10 +129,12 @@
       <!-- <h2 class="title is-4" style="margin-top: 3rem; text-align: center;">1. Formation Navigation in Obstacle-Rich Environments</h2> -->
       <video poster="" id="tree"  controls muted  playsinline height="100%">
         <!-- Your video here -->
-        <source src="static/videos/formation-convergencev2.mp4"
+        <source src="static/videos/formation-convergence.mp4"
         type="video/mp4">
       </video>
-      
+      <h2 class="subtitle has-text-centered">
+       The formation converges from an initially disordered configuration toward the desired interlaced formation, with particularly evident convergence observed in the middle-left region.
+      </h2>
     </div>
   </div>
 </section>
@@ -143,9 +148,7 @@
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-Large-scale connected and automated vehicle (CAV) formation control requires timely command computation to maintain global formation coordination. However, classical optimization-based methods suffer from exponential growth in computational complexity as the formation size increases, making them impractical for large-scale CAV formations.
-To address this challenge, we propose TOGIA, a task-oriented global-interaction-aware multi-agent reinforcement learning (MARL) framework built upon the centralized training and decentralized execution (CTDE) paradigm. 
-We develop TOGIA-TD3 by extending twin delayed deep deterministic policy gradient (TD3) with a global critic in addition to the individual critic, enabling joint optimization of ego-level task objectives and global formation coordination objectives. The global critic captures pairwise interactions through variational inference for consequence-grounded interaction modeling, and further integrates these interactions through the graph attention mechanism to model global dependencies. A counterfactual baseline is further introduced to quantify the contribution of each CAV to the global objective, thereby guiding effective cooperative policy learning. Experiments show that TOGIA reduces computation time to the millisecond level with only minor degradation in formation performance, and real-world tests validate its practical applicability.
+Large-scale connected and automated vehicle (CAV) formation control requires timely command computation to maintain global formation coordination. However, classical optimization-based methods suffer from rapidly increasing computational complexity as the formation size increases, making them impractical for large-scale CAV formations. To address this challenge, we propose TOGIA, a task-oriented global-interaction-aware multi-agent reinforcement learning (MARL) framework built upon the centralized training and decentralized execution (CTDE) paradigm. We develop TOGIA-TD3 by extending twin delayed deep deterministic policy gradient (TD3) with a global critic in addition to the individual critic, enabling joint optimization of ego-level task objectives and global formation coordination objectives. The global critic captures pairwise interactions through variational inference for consequence-grounded interaction modeling, and further integrates these interactions through the graph attention mechanism to model global dependencies. A counterfactual baseline is further introduced to quantify the contribution of each CAV to the global objective, thereby guiding effective cooperative policy learning. Experiments show that TOGIA reduces computation time to the millisecond level with only minor degradation in formation performance, and real-world tests validate its practical applicability.
           </p>
         </div>
       </div>
